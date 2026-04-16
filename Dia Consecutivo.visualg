@@ -1,0 +1,30 @@
+algoritmo "Dia Consecutivo"
+
+var
+   dia: caractere
+
+inicio
+   escreval("Digite um dia da semana por extenso:")
+   escreval("(domingo, segunda-feira, terca-feira, quarta-feira, quinta-feira, sexta-feira, sabado)")
+   leia(dia)
+
+   escolha dia
+      caso "domingo"
+         escreval("Proximo dia: segunda-feira")
+      caso "segunda-feira"
+         escreval("Proximo dia: terca-feira")
+      caso "terca-feira"
+         escreval("Proximo dia: quarta-feira")
+      caso "quarta-feira"
+         escreval("Proximo dia: quinta-feira")
+      caso "quinta-feira"
+         escreval("Proximo dia: sexta-feira")
+      caso "sexta-feira"
+         escreval("Proximo dia: sabado")
+      caso "sabado"
+         escreval("Proximo dia: domingo")
+      outrocaso
+         escreval("Dia invalido")
+   fimescolha
+
+fimalgoritmo
